@@ -1,0 +1,79 @@
+:root {
+    --bs-font-sans-serif: 'Inter', sans-serif;
+    --bs-primary: #4F46E5;
+    --bs-primary-rgb: 79, 70, 229;
+    --bs-link-color: #4F46E5;
+    --bs-link-hover-color: #4338CA;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    font-family: var(--bs-font-sans-serif);
+}
+
+.main-content {
+    flex: 1;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.card-login {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.schedule-card {
+    transition: all 0.2s ease-in-out;
+    border: none;
+    border-left: 5px solid var(--bs-primary);
+}
+.schedule-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+.schedule-card .card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+.schedule-card .card-title {
+    color: var(--bs-primary);
+    font-weight: 700;
+}
+.schedule-card .card-subtitle {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.profile-list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+.profile-list-item .icon-label {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    color: #333;
+}
+.profile-list-item .icon-label i {
+    font-size: 1.25rem;
+    color: var(--bs-primary);
+    margin-right: 12px;
+}
+.profile-list-item .data-value {
+    font-weight: 500;
+    color: #555;
+    text-align: right;
+}
